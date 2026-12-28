@@ -19,5 +19,19 @@
     "height": 1080,
     "url": "https://images.prismic.io/data4thepeople/7IPO_qzTnGugTN1M_betting-the-house-on-billionaires-hero-1680x1080.jpg?auto=format,compress",
     "stamp": "1019372:1789948558"
+  },
+  "images/v2/01-labor-force-nebraska.gif": {
+    "id": "RB8wiQRLq1urEJCS",
+    "width": 990,
+    "height": 854,
+    "url": "https://images.prismic.io/data4thepeople/RB8wiQRLq1urEJCS_01-labor-force-nebraska.gif?auto=format,compress",
+    "stamp": "2259387:1798495999"
+  },
+  "images/v2/02-labor-force-arkansas.gif": {
+    "id": "lDV6uytldpT9eI1m",
+    "width": 990,
+    "height": 854,
+    "url": "https://images.prismic.io/data4thepeople/lDV6uytldpT9eI1m_02-labor-force-arkansas.gif?auto=format,compress",
+    "stamp": "2094191:1798496005"
   }
 }

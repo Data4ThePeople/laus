@@ -1,0 +1,11 @@
+{
+  "title": "Arkansas’s labor force by county, 2010 to 2026",
+  "caption": "20-year change in labor force by county, January 2010 to July 2026. Structural loss, in orange, goes from 12 counties to 45 of 75.",
+  "source": "U.S. Bureau of Labor Statistics (LAUS); Data 4 The People analysis",
+  "source_ids": [],
+  "alt": "Animated map of Arkansas, January 2010 to July 2026, with each county shaded by the change in its civilian labor force against the same month 20 years earlier. Orange spreads across the south and east of the state while the northwest corner stays dark blue. Benton County, home of Walmart, is in the darkest blue at 71% growth, with Washington County next to it at 41%.",
+  "width": "wide",
+  "data_through": "2026-07-01",
+  "cadence": "quarterly",
+  "method_link": "https://github.com/Data4ThePeople/laus/blob/main/DATASETS.md"
+}

@@ -1,0 +1,11 @@
+{
+  "title": "Nebraska’s labor force by county, 2010 to 2026",
+  "caption": "20-year change in labor force by county, January 2010 to July 2026. Structural loss, in orange, goes from 4 counties to 59 of 93.",
+  "source": "U.S. Bureau of Labor Statistics (LAUS); Data 4 The People analysis",
+  "source_ids": [],
+  "alt": "Animated map of Nebraska, January 2010 to July 2026, with each county shaded by the change in its civilian labor force against the same month 20 years earlier. Counties turn from blue to orange across most of the state, leaving a blue cluster around Omaha in the east. Sarpy County is the darkest blue at 52% growth, with Douglas County next to it at 24%.",
+  "width": "wide",
+  "data_through": "2026-07-01",
+  "cadence": "quarterly",
+  "method_link": "https://github.com/Data4ThePeople/laus/blob/main/DATASETS.md"
+}

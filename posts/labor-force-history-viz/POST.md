@@ -4,11 +4,11 @@ subtitle: Where every U.S. county's labor force stands against 20 years ago, mon
 slug: labor-force-history-viz
 prismic_label: "Visualization: Labor Force History"
 prismic_id: abfuCxQAACYAxMRO
-date: 2026-03-16
-updated: 2026-09-15
+date: 2026-09-15
+updated: 2026-11-04
 section: Visualization
-hero: images/labor-force-history-viz-hero-1680x1080.png
-hero_alt: Screenshot of the Data 4 The People interactive map of 20-year change in labor force by county for July 2026. U.S. counties, with Alaska, Hawaii and Puerto Rico in insets, are shaded from dark teal for growth to dark coral for loss, and dark coral covers much of the Great Plains, the Midwest and Appalachia. A side panel shows Saginaw County, Michigan, down 18.2% over 20 years, and a count of 1,281 of 3,214 counties in Structural Loss.
+hero: images/v2/labor-force-history-viz-hero-1680x1080.png
+hero_alt: Cover reading "Labor force trends by county. Every U.S. county, July 2026." Beside it, a map of U.S. counties, with Alaska, Hawaii and Puerto Rico below, shaded by 20-year change in labor force from dark orange for the largest losses to dark blue for the largest gains. Dark orange covers much of the Great Plains, the Midwest and Appalachia: 1,281 of 3,214 counties are down more than 10%.
 meta_title: Labor Force by County: 20-Year Change Map, 2010 to Today
 description: See how every U.S. county's labor force changed over 20 years, month by month since 2010. Free interactive map built on BLS county data.
 keywords: labor force by county, county labor force data, labor force map by county, BLS LAUS county data, labor force decline by county, counties losing workers, county labor force trends, structural labor force decline
@@ -23,9 +23,10 @@ app_url: https://data4thepeople.github.io/laus/
 app_name: Twenty-year change in labor force by county
 app_category: ReferenceApplication
 drop_cap: false
-heading_spacer: 20px
-caption_spacer: 20px
+heading_spacer: none
+caption_spacer: none
 dividers: false
+keep_schema: true
 ---
 
 # Visualizing Labor Force Trends by County
@@ -33,6 +34,8 @@ dividers: false
 *This post includes an interactive data visualization, which is best viewed on a computer or tablet. However, if you must use your phone, at least turn it landscape.*
 
 The map below shows every U.S. county's 20-year change in civilian labor force, month by month since January 2010, built from the Bureau of Labor Statistics' Local Area Unemployment Statistics.
+
+::: spacer 20px
 
 <iframe src="https://data4thepeople.github.io/laus/" width="100%" height="780" style="border:0" title="Twenty-year change in labor force by county"></iframe>
 
@@ -55,6 +58,8 @@ The tool provides four views of the same data:
 
 The visualization is free, and we rebuild it after BLS publishes each new month of county data.
 
+::: spacer 20px
+
 ## How to use
 
 **Observe.** The map is a heat map of every U.S. county and Puerto Rico municipio, colored by the change in its civilian labor force over the 20 years ending in the month shown. Six colors run from deepest teal for the fastest-growing counties to darkest coral for the counties in structural loss. The month is in large type above the map.
@@ -67,9 +72,13 @@ The visualization is free, and we rebuild it after BLS publishes each new month 
 
 **Watch flags.** Tick the box to add stripes to counties whose labor force is turning. Rising white stripes mark a positive watch. Falling dark stripes mark a negative watch. The definitions are in Part 4 below.
 
+::: spacer 20px
+
 ## What this page is
 
-Every chart we publish should be verifiable, questionable and reproducible by anyone. This page documents the complete method: where the data comes from, every transformation, and every decision point. Nothing here is proprietary. The code and the data pipeline are public at [github.com/Data4ThePeople/laus](https://github.com/Data4ThePeople/laus), and a reader with a computer and an internet connection can rebuild the whole page from scratch.
+Every chart we publish should be verifiable, questionable and reproducible by anyone. This page documents the complete method: where the data comes from, every transformation, and every decision point. Nothing here is proprietary. The code and the data pipeline are public in [our GitHub repository](https://github.com/Data4ThePeople/laus), and a reader with a computer and an internet connection can rebuild the whole page from scratch.
+
+::: spacer 20px
 
 ## The data source
 
@@ -77,7 +86,9 @@ Every labor force figure comes from the U.S. Bureau of Labor Statistics program 
 
 We use one measure, the civilian labor force, at one geography, counties and equivalents. That is 3,225 series in all, including the 78 municipios of Puerto Rico, running monthly from January 1990 to the latest month. The county figures are not seasonally adjusted, because BLS does not publish seasonally adjusted county data. That fact shapes the whole method, as Part 1 explains.
 
-**The files we read, from the BLS bulk download at download.bls.gov/pub/time.series/la/:**
+**The files we read, from the BLS bulk download, in its time.series/la folder:**
+
+::: spacer 20px
 
 ::: html 240px
 <table style="border-collapse:collapse;width:100%;max-width:640px;font-family:'Open Sans',sans-serif;font-size:16px;line-height:1.5;color:#bbbdc0;">
@@ -112,7 +123,11 @@ The county shapes on the map come from the U.S. Census Bureau's 2024 cartographi
 
 **Live retrieval.** Each build downloads the BLS files directly. There are no manual downloads and no hand-typed numbers. The map always reflects the most recent BLS release at the time it was built, and the footer of the map states the latest month it contains.
 
+::: spacer 20px
+
 ## Part 1, The map and the six bands
+
+::: spacer 20px
 
 ### Step 1: Compare each county to itself, 20 years earlier, in the same month
 
@@ -122,9 +137,13 @@ The same-month rule matters because the county data is not seasonally adjusted. 
 
 Because LAUS county data begins in January 1990, the first month with a 20-year comparison is January 2010. That is where the animation starts.
 
+::: spacer 20px
+
 ### Step 2: Sort the result into six bands
 
 The six bands and their ranges are below.
+
+::: spacer 20px
 
 ::: html 320px
 <table style="border-collapse:collapse;width:100%;max-width:640px;font-family:'Open Sans',sans-serif;font-size:16px;line-height:1.5;color:#bbbdc0;">
@@ -165,9 +184,13 @@ The six bands and their ranges are below.
 
 Each edge belongs to the band above it. A county at exactly -10.0% is At-risk, not Structural Loss. A county at exactly +20.0% is a Superstar. The band edges live in one place in the code and every table, count and color on the page derives from them.
 
+::: spacer 20px
+
 ### Step 3: Color by band
 
 The six bands use a diverging scale: teal for growth, coral for loss, with the two bands nearest zero in the lightest shades. The scale was checked for lightness order and text contrast so darker always means farther from zero on either side. Counties with no 20-year comparison in a month are drawn in a neutral gray.
+
+::: spacer 20px
 
 ### Step 4: Handle the months and counties with no comparison
 
@@ -178,11 +201,15 @@ A county gets no band in a month when either end of the 20-year comparison is mi
 - **Puerto Rico in March and April 2020.** BLS published no Puerto Rico data for those two months. Puerto Rico drops out of those two frames and will drop out again in 2040.
 - **Alaska.** Seven census areas were created in 2010 or 2020 and do not yet have 20 years of history. They stay gray throughout.
 
+::: spacer 20px
+
 ### Step 5: Controls
 
 - **Month.** A slider and step buttons choose any month from January 2010 to the latest month. The month is printed in large type.
 - **State or territory.** A selector zooms the map to one state, fades every other county to about 20% so the neighbors stay visible, and filters every count on the page to that state. Alaska, Hawaii and Puerto Rico zoom into their own insets.
 - **Insets.** Alaska, Hawaii and Puerto Rico sit in boxes below the lower 48. Puerto Rico is enlarged so its 78 municipios can be hovered.
+
+::: spacer 20px
 
 ## Part 2, The play animation (new)
 
@@ -190,9 +217,13 @@ Press Play and the map steps through every month from January 2010 to the latest
 
 Playback stops on the latest month. Every panel on the page, including the hover chart for a pinned county, updates with each frame.
 
+::: spacer 20px
+
 ## Part 3, The hover trend chart
 
 Hover or tap a county and the chart shows its monthly labor force over the exact 20 years behind its color: 240 months, ending in the month on the map. A dot marks each end of the window. The label above the chart reads the county's labor force, its 20-year change, its band and any watch flag.
+
+::: spacer 20px
 
 ### The scale is fixed, and it slides
 
@@ -202,9 +233,13 @@ We did this because the two obvious choices both mislead. An axis that starts at
 
 The default window spans 40 index points. When a county's line moves more than that, a hyper-growth county at +60% for example, the scale compresses to fit and the chart says "compressed scale" in the corner.
 
+::: spacer 20px
+
 ### About the labor force label
 
 Labor force values in the label and in the lists are exact for counties whose labor force has never topped 65,000. For larger counties the value is within about 40 workers and shown as "about." This is a trade for a page that loads as one file with no server behind it. The BLS figure to the person is in the public BLS files.
+
+::: spacer 20px
 
 ## Part 4, Watch flags (new)
 
@@ -230,6 +265,8 @@ Why a 12-month average: the county data is not seasonally adjusted and small cou
 
 A county can be in Structural Loss and on positive watch at the same time. That is the point. It is the county that has been hurt for 20 years but has turned.
 
+::: spacer 20px
+
 ## Part 5, The stats panels
 
 **Counties by band.** The count in each band for the month on the map, with a bar for its share. When watch flags are on, the panel adds the count of positive and negative flags.
@@ -240,15 +277,18 @@ A county can be in Structural Loss and on positive watch at the same time. That 
 
 All three panels follow the state selector.
 
+::: spacer 20px
+
 ## Updating
 
 We rebuild the page after BLS publishes a new month of county data, which arrives roughly a month to six weeks after the month ends. The process is mechanical. A script downloads the BLS files, computes every 20-year change and band, computes the watch flags, and writes the page. The page is one file with no server behind it, published from the public repository. No number on it is typed by hand.
 
 BLS revises county data each spring. When that happens the whole history is rebuilt, and counts for past months can shift by a few counties.
 
+::: spacer 20px
+
 ::: blurb Honest notes and limitations
 - **Recent months are preliminary.** BLS county figures for the current year are estimates and are revised the following spring. A band or a flag on the latest month is softer than one from a year ago. Between the June 2026 article and this update, revisions moved the April 2026 Structural Loss count from 1,160 to 1,156.
-- **2026 sits on the far side of a population-control break.** Every January the household survey adopts new Census population estimates, and they are never applied to earlier months. The January 2026 update used estimates with much lower net international migration, and BLS puts its one-time effect at about 355,000 fewer people in the national labor force, or 0.2%. Any comparison that crosses January 2026, including the change panel on this page, carries that step. It accounts for roughly a tenth of the swing in the national year-over-year rate. The slowdown itself is wider than the break: from January to July 2026, 38% of counties lost labor force, against 19% to 30% in every year since 2010 except 2020, and that window contains no control change. This year's annual revision of county data was also delayed by the appropriations lapse, so the 2026 months rest on a less settled base than usual.
 - **Same-month only.** Because the data is not seasonally adjusted, the tool never compares one month to the month before it. Every comparison on the page is same-month: 20 years back for the bands, one year back for the change panel, three years back for the flags.
 - **The band edges are sharp.** In April 2026, 47 counties sat within a quarter of a percentage point of the -10% line. Small revisions move counties across it. Lead with the trend, not with the exact count.
 - **The county universe changes.** Seven Louisiana parishes drop out for ten months because of Katrina. Connecticut's data is on its nine planning regions, not its eight historical counties. Four Alaska areas were discontinued in 2009 or 2019 and seven were created. The page draws what BLS publishes and grays out the rest.
@@ -258,9 +298,11 @@ BLS revises county data each spring. When that happens the whole history is rebu
 - **We did not invent the data.** Every number on the page comes from BLS. Our contribution is the reorganization: the same-month 20-year comparison, the bands, the watch rules, and the interactivity.
 :::
 
+::: spacer 20px
+
 ## Reproduce it yourself
 
-Everything needed is public. The repository at [github.com/Data4ThePeople/laus](https://github.com/Data4ThePeople/laus) holds the code, the tests, and this method. Run the five commands in its README in order: ingest, classify, watch, geo, viz. The first downloads about 340 megabytes from BLS; the last writes the page. The band edges, the watch thresholds and the color scale each live in one named place in the code.
+Everything needed is public. [Our GitHub repository](https://github.com/Data4ThePeople/laus) holds the code, the tests, and this method. Run the five commands in its README in order: ingest, classify, watch, geo, viz. The first downloads about 340 megabytes from BLS; the last writes the page. The band edges, the watch thresholds and the color scale each live in one named place in the code.
 
 If you rebuild it and get a different answer, we want to know. [Contact us](mailto:connect@data4thepeople.com).
 
@@ -268,37 +310,55 @@ If you rebuild it and get a different answer, we want to know. [Contact us](mail
 
 ## Common questions
 
+::: spacer 20px
+
 ### What is the civilian labor force?
 
 It is the number of people age 16 and over who are either working or actively looking for work. It leaves out people who have retired, stopped looking, or moved away. That is why it can shrink while the unemployment rate looks fine: a person who leaves the workforce is not counted as unemployed.
+
+::: spacer 20px
 
 ### Why compare each county to 20 years ago instead of last year?
 
 A one-year change is mostly noise in a small county, and it says nothing about whether a place is on a long slide or a long climb. Twenty years covers a full generation of workers entering and leaving, so the change shows the structure of a local economy rather than one good or bad year. The page also shows the one-year and three-year picture through the change panel and the watch flags.
 
+::: spacer 20px
+
 ### What does Structural Loss mean?
 
 A county is in Structural Loss when its labor force is down more than 10% from the same month 20 years earlier. The name is ours, not the government's. We chose it because a decline of that size over that long a period is rarely a cycle. In our view, it often reflects an aging population that is not being replaced by younger workers.
+
+::: spacer 20px
 
 ### Why is the map gray for October 2025?
 
 BLS did not publish county data for October 2025 because of the federal appropriations lapse. Only Puerto Rico has figures for that month. The map shows the gap as it is rather than filling it in. The same gap appears for seven New Orleans-area parishes from September 2025 through June 2026, because their data 20 years earlier is missing after Hurricane Katrina.
 
+::: spacer 20px
+
 ### What is a positive watch or a negative watch?
 
 They are flags for counties whose labor force is turning right now, separate from the 20-year band. A positive watch means the labor force has climbed at least 2% off a low that is at least a year old, is still rising, and is above where it was three years ago. A negative watch means it is down at least 1% from a year ago and at least 2% from three years ago. Part 4 above has the full rules.
+
+::: spacer 20px
 
 ### Why does the hover chart not start at zero?
 
 An axis that starts at zero shrinks a 15% decline to a small dip near the top of the chart, which makes the change hard to see. Instead the chart uses the same vertical scale for every county and slides its window to fit the data. A 10% drop looks the same in a county of 500 workers as in one of 500,000, and it is never stretched to look bigger than it is.
 
+::: spacer 20px
+
 ### How often is the page updated?
 
 Each time BLS publishes a new month of county data, roughly a month to six weeks after the month ends. The rebuild is a script, not a manual edit, so every count and every flag updates at once. BLS also revises county data each spring, and the whole history is rebuilt when that happens.
 
+::: spacer 20px
+
 ### Why do the counts here differ from the June 2026 article?
 
 BLS revised the county data after [that article](https://www.data4thepeople.com/p/geographic-virus-accelerating/) was written. The April 2026 Structural Loss count moved from 1,160 to 1,156, and the one-year change from 132 to 128. This page reflects the latest data.
+
+::: spacer 20px
 
 ### Is the visualization free to use?
 

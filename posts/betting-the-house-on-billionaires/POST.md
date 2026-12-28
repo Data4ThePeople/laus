@@ -1,29 +1,34 @@
 ---
 title: Is America betting the house on its billionaires?
-subtitle: Nebraska and Arkansas are turning red on our labor force map. Most of the green that is left sits next to two of the best-known fortunes in the country.
+subtitle: Nebraska and Arkansas are turning orange on our labor force map. Most of the blue that is left sits next to two of the best-known fortunes in the country.
 slug: betting-the-house-on-billionaires
 prismic_label: "Data 4 Thought: Betting the House on Billionaires"
-prismic_id:
+prismic_id: arBzbhEAAC4AKLO_
 date: 2026-09-20
 time: 16:30:00-04:00
 section: Data 4 Thought
 hero: images/betting-the-house-on-billionaires-hero-1680x1080.jpg
 hero_alt: Aerial photograph of a vast dead orchard at sunset. Bare gray trees in long rows fill the frame to a flat horizon, standing in dry tan dirt. At the center stands one much larger tree made entirely of gold metal, its trunk, branches and thousands of leaves cast in gold and catching the low sun. A ragged band of green grass runs past its base, with several bare dead trees standing inside the green, and a handful of living green trees far out in the dead rows.
 meta_title: Labor Force Decline in Nebraska and Arkansas, 2026
-description: Nebraska has 59 of 93 counties in structural labor force loss, Arkansas 45 of 75. The green that is left sits around Omaha and Bentonville.
+description: Nebraska has 59 of 93 counties in structural labor force loss, Arkansas 45 of 75. The blue that is left sits around Omaha and Bentonville.
 keywords: nebraska labor force, arkansas labor force, labor force decline by county, bentonville economy, omaha economy, counties losing workers, structural labor force decline, wealth concentration
 schema_type: article
-drop_cap: true
-heading_spacer: 20px
-caption_spacer: 20px
+drop_cap: false
+heading_spacer: none
+caption_spacer: none
 dividers: false
+updated: 2026-12-28
+updated_time: 18:26:00-05:00
+keep_schema: true
 ---
 
 # Is America betting the house on its billionaires?
 
 ::: blurb
-Disclaimer: While this post is rooted in data, much of it reflects my opinion based on my experience of America. Take what you want from it and leave the rest.
+<strong><em>Disclaimer: While this post is rooted in data, much of it reflects my opinion based on my experience of America. Take what you want from it and leave the rest.</em></strong>
 :::
+
+::: spacer 20px
 
 ## America is run by billionaires
 
@@ -40,29 +45,41 @@ What about the billionaire we have tasked with negotiating foreign policy in the
 
 Or the billionaires running the biggest AI labs, who have just [warned us about the existential risk that AI could present](https://www.washingtonpost.com/technology/2026/09/12/ais-existential-threatsuddenly-has-washingtonsattention/) and urged us to slow down the pace of development, only for our government (run by another billionaire) to [tell us not to worry about their warnings](https://www.cnn.com/2026/09/13/politics/ai-washington-regulation-politics-obama-trump)?
 
+::: spacer 20px
+
 ## Can billionaires prop up their own communities?
 
 But this post is not about these billionaires. It's a post on the local labor force dynamics that we have been exploring for months.
 
 You see, there are two states with very well-known billionaires (one is a family, not a person) who are tied to very specific cities that are off the beaten path. That's Warren Buffett (Omaha, NE) and Walmart founders, the Walton family (Bentonville, AR).
 
-Here's what's interesting. When you play our labor force visualizations for Nebraska and Arkansas over time (from 2010 through 2026) what you will see is a wave of red engulfing both states. Recall that red signifies labor forces that are in structural decline – those that have dropped more than 10% over the past 20 years. Go find a city manager and talk to them (as I did). Ask them what keeps them up at night and they will likely tell you the labor force. That's because if the number of people working in your city grows, so does the tax base that funds it. And if people have jobs, they pay property tax and they spend money. The virtuous cycle of economic growth compounds. Now if your labor force is going in the opposite direction, it all works in reverse. Fewer people looking for work? Fewer employers will want to move operations to your city. We've written about this [many](https://www.data4thepeople.com/p/five-takeaways-labor-force-decline) [times](https://www.data4thepeople.com/p/geographic-virus-accelerating/). It bears repeating again.
+Here's what's interesting. When you play our labor force visualizations for Nebraska and Arkansas over time (from 2010 through 2026) what you will see is a wave of orange engulfing both states. Orange signifies labor forces that are in structural decline – those that have dropped more than 10% over the past 20 years. Go find a city manager and talk to them (as I did). Ask them what keeps them up at night and they will likely tell you the labor force. That's because if the number of people working in your city grows, so does the tax base that funds it. And if people have jobs, they pay property tax and they spend money. The virtuous cycle of economic growth compounds. Now if your labor force is going in the opposite direction, it all works in reverse. Fewer people looking for work? Fewer employers will want to move operations to your city. We've written about this [many](https://www.data4thepeople.com/p/five-takeaways-labor-force-decline) [times](https://www.data4thepeople.com/p/geographic-virus-accelerating/). It bears repeating again.
 
-So, take a look at these two maps. Watch the sea of red descend over these states like the plague and then notice the remaining green. The deepest darkest green sits in one metro in each state, and in each case it is the metro our billionaires call home. Arkansas's darkest county is Benton, where Walmart is headquartered. Benton County has experienced 71% growth in its labor force over the last 20 years. Nebraska's leader is Sarpy County, the county next door to Buffett's Omaha, with 52% growth over 20 years. Omaha's own Douglas County is right behind Sarpy at 24% growth.
+So, take a look at these two maps. Watch the sea of orange descend over these states like the plague and then notice the remaining blue. The deepest darkest blue sits mostly in one metro in each state, and in each case it is the metro our billionaires call home. Arkansas's darkest county is Benton, where Walmart is headquartered. Benton County has experienced 71% growth in its labor force over the last 20 years. Nebraska's leader is Sarpy County, the county next door to Buffett's Omaha, with 52% growth over 20 years. Omaha's own Douglas County is right behind Sarpy at 24% growth.
 
 In Nebraska, 4 of 93 counties were in structural loss in January 2010. In July 2026 it is 59 of 93.
 
-![Animated map of Nebraska, January 2010 to July 2026, with each county shaded by the change in its civilian labor force against the same month 20 years earlier. Counties turn from green and gray to red across most of the state, leaving a green cluster around Omaha in the east. Sarpy County is the darkest green at 52% growth, with Douglas County next to it at 24%.](images/01-labor-force-nebraska.gif)
-*Nebraska, 20-year change in labor force by county, January 2010 to July 2026. Structural loss in red goes from 4 counties to 59 of 93.*
+#### Nebraska’s labor force by county, 2010 to 2026
+
+![Animated map of Nebraska, January 2010 to July 2026, with each county shaded by the change in its civilian labor force against the same month 20 years earlier. Counties turn from blue to orange across most of the state, leaving a blue cluster around Omaha in the east. Sarpy County is the darkest blue at 52% growth, with Douglas County next to it at 24%.](images/v2/01-labor-force-nebraska.gif)
+*20-year change in labor force by county, January 2010 to July 2026. Structural loss, in orange, goes from 4 counties to 59 of 93. Source: U.S. Bureau of Labor Statistics (LAUS); Data 4 The People analysis.*
+
+::: spacer 20px
 
 Arkansas starts from a worse place and ends in a similar one: 12 counties in structural loss in January 2010, 45 in July 2026.
 
-![Animated map of Arkansas, January 2010 to July 2026, with each county shaded by the change in its civilian labor force against the same month 20 years earlier. Red spreads across the south and east of the state while the northwest corner stays dark green. Benton County, home of Walmart, is the darkest green in Arkansas at 71% growth, with Washington County next to it at 41%.](images/02-labor-force-arkansas.gif)
-*Arkansas, 20-year change in labor force by county, January 2010 to July 2026. Structural loss in red goes from 12 counties to 45 of 75.*
+#### Arkansas’s labor force by county, 2010 to 2026
+
+![Animated map of Arkansas, January 2010 to July 2026, with each county shaded by the change in its civilian labor force against the same month 20 years earlier. Orange spreads across the south and east of the state while the northwest corner stays dark blue. Benton County, home of Walmart, is in the darkest blue at 71% growth, with Washington County next to it at 41%.](images/v2/02-labor-force-arkansas.gif)
+*20-year change in labor force by county, January 2010 to July 2026. Structural loss, in orange, goes from 12 counties to 45 of 75. Source: U.S. Bureau of Labor Statistics (LAUS); Data 4 The People analysis.*
+
+::: spacer 20px
 
 To be clear these charts do not prove causality. Not even close. Walmart's HQ is in Benton County, and it has attracted suppliers and other members of the supply chain the way a porch light pulls in moths. [Walmart supplier offices in Northwest Arkansas](https://talkbusiness.net/2018/06/the-supply-side-suppliers-presence-in-northwest-arkansas-created-real-estate-boom/) went from 48 in 1994 to more than 1,600 by 2018. But then there is the fact that Bentonville has become one of the top mountain biking destinations in the country simply because members of the Walton family liked mountain biking… and [championed, designed, and heavily funded](https://www.outsideonline.com/outdoor-adventure/biking/single-track-minds/) Bentonville's trail infrastructure from scratch. Clearly, we can't dismiss the Walton family's role in pouring money into their hometown to turn it into a labor force juggernaut.
 
 Omaha's growth is impossible to directly attribute to Warren Buffett and Berkshire Hathaway. But Warren Buffett is arguably the most famous investor of all time and spent his whole career tied to his hometown. He has also [minted crops of millionaires in Omaha](https://www.cnbc.com/2024/05/18/touring-omaha-with-a-warren-buffett-author.html) who invested with him early on, who have poured money back into the city. This is correlation, not causality. But again, it's hard to not at least wonder what would have happened to Omaha had Warren Buffett decided to move to Palm Beach 50 years ago.
+
+::: spacer 20px
 
 ## America's billionaire concentration risk
 
@@ -82,7 +99,7 @@ Maybe that's why it feels like America has grown so weak.
 
 ## How we measured this
 
-Both maps come from the same county data as [our labor force map](https://www.data4thepeople.com/p/labor-force-history-viz): the civilian labor force by county from the Bureau of Labor Statistics Local Area Unemployment Statistics program, not seasonally adjusted. Each county is compared to the same calendar month 20 years earlier, so a July frame is always measured against July. A county is in structural loss, our red, when its labor force is more than 10% below that mark, and in hyper-growth, our darkest green, when it is more than 40% above it. The frames run from January 2010 to July 2026. Months from 2026 are preliminary until the spring revision. The map is free to use, and the code behind it is public at [github.com/Data4ThePeople/laus](https://github.com/Data4ThePeople/laus).
+Both maps come from the same county data as [our labor force map](https://www.data4thepeople.com/p/labor-force-history-viz): the civilian labor force by county from the Bureau of Labor Statistics Local Area Unemployment Statistics program, not seasonally adjusted. Each county is compared to the same calendar month 20 years earlier, so a July frame is always measured against July. A county is in structural loss, our orange, when its labor force is more than 10% below that mark, and in hyper-growth, our darkest blue, when it is more than 40% above it. The frames run from January 2010 to July 2026. Months from 2026 are preliminary until the spring revision. The map is free to use, and the code behind it is public in [our GitHub repository](https://github.com/Data4ThePeople/laus).
 
 What this does not tell you: the labor force counts people who live in a county, not people who work there, so a county can grow because a neighboring county's workers moved in. The 20-year window also means a county's color today is partly a story about 2006. And nothing on these maps can separate what a single employer or a single family did from the migration, births, deaths and retirements happening around them.
 
@@ -92,13 +109,19 @@ What this does not tell you: the labor force counts people who live in a county,
 
 ## Common questions
 
+::: spacer 20px
+
 ### How many Nebraska counties are losing workers?
 
 In July 2026, 59 of Nebraska's 93 counties had a civilian labor force more than 10% below where it stood 20 years earlier. In January 2010 that was 4 counties.
 
+::: spacer 20px
+
 ### Which Arkansas counties are growing fastest?
 
 Benton County, where Walmart is headquartered, is up 71% over 20 years, the largest gain in the state. Washington County next to it is up 41%, and Saline County, outside Little Rock, is up 44%.
+
+::: spacer 20px
 
 ### Do billionaires make their hometowns grow?
 
