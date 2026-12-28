@@ -19,7 +19,6 @@ caption_spacer: none
 dividers: false
 updated: 2026-12-28
 updated_time: 18:26:00-05:00
-keep_schema: true
 ---
 
 # Is America betting the house on its billionaires?
