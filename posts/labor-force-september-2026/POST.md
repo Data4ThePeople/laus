@@ -4,6 +4,8 @@ subtitle: 1,132 U.S. counties were in structural loss in September, a net increa
 slug: labor-force-september-2026
 date: 2026-11-04
 time: 06:30:00-05:00
+updated: 2026-12-28
+updated_time: 18:52:00-05:00
 section: Data 4 Thought
 hero: images/v2/labor-force-september-2026-hero-1680x1080.png
 hero_alt: Labor force loss across U.S. counties. Share in structural loss, each September. Bar chart of the share of U.S. counties and Puerto Rico municipios in structural labor force loss each September from 2012 to 2026. The bars rise from 12.3% in 2012 to a high of 36.2% in 2022, dip to 31.6% in 2024, then rise to 35.2% in 2026, which is blue. Earlier years are gray.
@@ -25,10 +27,10 @@ dividers: false
 
 The Bureau of Labor Statistics (BLS) posted county labor force data through September 2026 on October 28, 2026. In September, 1,132 of 3,214 U.S. counties and Puerto Rico municipios were in structural labor force loss. That means their labor force was more than 10% below the same month 20 years earlier. It works out to 35.2% of all counties. The map below, from our free [interactive labor force map](https://www.data4thepeople.com/p/labor-force-history-viz), shows every county's 20-year change, month by month, through September 2026.
 
-<iframe src="https://data4thepeople.github.io/laus/" width="100%" height="780" style="border:0" title="Twenty-year change in labor force by county"></iframe>
+<iframe src="https://data4thepeople.github.io/laus/#month=2026-09" width="100%" height="780" style="border:0" title="Twenty-year change in labor force by county"></iframe>
 ::: spacer 5px
 
-Looking at the 3,207 counties with data in both years, the number of counties in structural loss rose by 40 from September 2025. In all, 129 counties entered the structural loss group while 89 left it.
+Looking at the 3,207 counties with data in both years, the number of counties in structural loss rose by 40 from September 2025. In all, 129 counties entered the structural loss group while 89 left it. These are the figures BLS first published. BLS has since revised September to 1,130 counties, up 38 from a year earlier.
 
 The chart below shows the share of counties in structural loss for every September since 2012. September 2026 is the third highest, behind two post-COVID years: 2022 (36.2%) and 2021 (35.5%).
 

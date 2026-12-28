@@ -420,8 +420,10 @@
       if (!has) continue; const c0 = cat[prev + i]; if (c0 === 255) continue; if (c0 === SL) slPrev++; comparable++;
       if (c === SL && c0 !== SL) inSL++; if (c0 === SL && c !== SL) outSL++; if (c < c0) down++; if (c > c0) up++;
       const d = pct[row + i] - pct[prev + i]; if (d > 0) better++; else if (d < 0) worse++; }
-    let slPrevAll = 0; if (has) for (let i = 0; i < nC; i++) if (cat[prev + i] === SL && !(mask && !mask[i])) slPrevAll++;
-    return moversCache[fr] = { counts, total, posSL, negOut, posAll, negAll, inSL, outSL, down, up, better, worse, comparable, has, slPrevAll };
+    let slPrevAll = 0, prevTotal = 0; if (has) for (let i = 0; i < nC; i++) if (!(mask && !mask[i]) && cat[prev + i] !== 255) { prevTotal++; if (cat[prev + i] === SL) slPrevAll++; }
+    // A month BLS mostly skipped (October 2025) can't be compared: only the few counties it did publish would count.
+    const thinPrev = has && comparable < total / 2, thinNow = has && total < prevTotal / 2;
+    return moversCache[fr] = { counts, total, posSL, negOut, posAll, negAll, inSL, outSL, down, up, better, worse, comparable, has, slPrevAll, thin: thinPrev || thinNow, thinMonth: thinNow ? fr : fr - 12 };
   }
   function drawStats() {
     const s = movers(f); let html = '';
@@ -434,7 +436,10 @@
     $('bands-h').textContent = 'Counties by band' + (state ? ' · ' + (STATE_NAMES[state] || state) : '');
     $('movers-h').textContent = 'Change from a year earlier' + (state ? ' · ' + (STATE_NAMES[state] || state) : '');
     let m = '';
-    if (s.has) {
+    if (s.thin) {
+      m += '<span>Structural Loss now</span><span class="n">' + fmtN(s.counts[SL]) + '</span>';
+      m += '<span class="cap">BLS did not publish ' + frameLabel(s.thinMonth) + ' data for most counties, so there is no comparison with a year earlier.</span>';
+    } else if (s.has) {
       m += '<span>Structural Loss a year earlier</span><span class="n">' + fmtN(s.slPrevAll) + '</span>';
       m += '<span>Structural Loss now</span><span class="n">' + fmtN(s.counts[SL]) + '</span>';
       m += '<span>Entered Structural Loss</span><span class="n neg">' + fmtN(s.inSL) + '</span>';
@@ -447,7 +452,7 @@
     } else m += '<span class="cap">No same-month comparison a year earlier for the first year of frames.</span>';
     m += '<span>Structural Loss, positive watch</span><span class="n pos">' + fmtN(s.posSL) + '</span>';
     m += '<span>Other bands, negative watch</span><span class="n neg">' + fmtN(s.negOut) + '</span>';
-    m += '<span class="cap">Versus the same month a year earlier, counties with data in both months' + (s.has ? ' (' + fmtN(s.comparable) + ')' : '') + '.</span>';
+    if (s.has && !s.thin) m += '<span class="cap">Versus the same month a year earlier, counties with data in both months' + ' (' + fmtN(s.comparable) + ').</span>';
     $('movers').innerHTML = m;
     if ($('listsbox').open) drawLists();
   }
@@ -458,7 +463,7 @@
   function li(rows) { return '<ol>' + rows.map(([i, v]) => '<li><span class="nm">' + short(M.counties[i].n) + '</span><span class="v">' + compact(v) + ' · ' + pctText(pct[f * nC + i]) + '</span></li>').join('') + '</ol>'; }
   function drawLists() {
     const prev = (f - 12) * nC, N = framed ? 3 : 5; let html = '';
-    if (f >= 12) html += '<h3>Entered Structural Loss, by labor force</h3>' + li(topList((i, row) => cat[row + i] === SL && cat[prev + i] !== 255 && cat[prev + i] !== SL, N));
+    if (f >= 12 && !movers(f).thin) html += '<h3>Entered Structural Loss, by labor force</h3>' + li(topList((i, row) => cat[row + i] === SL && cat[prev + i] !== 255 && cat[prev + i] !== SL, N));
     html += '<h3>Structural Loss, positive watch</h3>' + li(topList((i, row) => cat[row + i] === SL && watch[row + i] === 1, N));
     html += '<h3>Negative watch outside Structural Loss</h3>' + li(topList((i, row) => cat[row + i] !== 255 && cat[row + i] !== SL && watch[row + i] === 2, N));
     $('lists').innerHTML = html;

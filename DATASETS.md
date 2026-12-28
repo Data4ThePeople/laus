@@ -18,14 +18,16 @@ User-Agent with a contact address, read from `D4TP_CONTACT` in the central
 `.env`.
 
 **Version and vintage.** Monthly release, about three weeks after the reference
-month. Current pull: November 2, 2026 (files posted October 28, 2026), covering
-January 1990 through September 2026. Each release can revise recent months,
+month. Current pull: December 28, 2026, covering January 1990 through October 2026.
+BLS posts a few large counties for the next month early (3 for November 2026);
+`lfd.ingest` drops a newest month until at least 90% of counties have a value. Each release can revise recent months,
 and the annual revision at the start of each calendar year re-estimates up to
 five prior years at once (published with the January data, usually in March). The
 November pull revised July 2026 slightly (Structural Loss 1,281 to 1,279);
-April 2025 and April 2026 did not move.
+April 2025 and April 2026 did not move. The December pull revised September 2026
+in 3,083 counties (Structural Loss 1,132 to 1,130) and no earlier month.
 
-**Coverage.** 3,225 county series, January 1990 to September 2026. Every classified
+**Coverage.** 3,225 county series, January 1990 to October 2026. Every classified
 county-month needs a valid observation in the same calendar month 20 years
 earlier, so the classified panel is smaller than the raw panel and its size
 moves month to month. Typical classified universe is about 3,210 counties.
@@ -58,6 +60,8 @@ the survey was suspended. Seven New Orleans-area parishes are null from
 September 2005 to June 2006 after Hurricane Katrina. Because we compare to the
 same month 20 years back, each of these gaps knocks a set of counties out of
 the classified universe twice: once in the gap year and once 20 years later.
+It also removes the year-earlier comparison one year later: October 2026 can be
+compared with October 2025 only in Puerto Rico, so the map shows no comparison.
 Counties missing from one snapshot and present in another are coverage gaps,
 not recoveries, and we report them separately.
 

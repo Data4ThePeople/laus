@@ -2,10 +2,10 @@
 
     betting-the-house-on-billionaires   the Nebraska and Arkansas animated maps (the cover is a photo-style
                                         illustration and stays)
-    labor-force-history-viz             the cover
+    labor-force-history-viz             the cover, for the latest month in data/classified.parquet
 
 Follows ~/.claude/d4tp-process/CHARTS.md, "Rebuilding an older chart": only the look changes. The bands are the ones
-first published, from the July 2026 map build saved in git (see charts_v2.july_data, which stops if data/ and that
+first published for the animations, from the July 2026 map build saved in git (see charts_v2.july_data, which stops if data/ and that
 build disagree). The animations keep the old frames, order, timing and loop: every January, April, July and October
 from January 2010 to July 2026 (October 2025 has no county data), then January 2010 and July 2026 in turn, three times.
 
@@ -21,6 +21,7 @@ import sys
 
 import matplotlib.pyplot as plt
 import numpy as np
+import pandas as pd
 from matplotlib.collections import PatchCollection
 from matplotlib.colors import to_hex, to_rgb
 from matplotlib.patches import Polygon, Rectangle
@@ -153,9 +154,11 @@ def billionaires(p, bands):
     assert got == (12, 45, 75), got
 
 
-def history(p, bands):
-    row = bands.loc[JULY].dropna().astype(int)
-    assert row.value_counts().sort_index().tolist() == [1281, 764, 525, 284, 229, 131]      # the old cover's panel
+def history(p, _):
+    bands = band_table(pd.read_parquet(DATA / "classified.parquet"))
+    month = bands.index.max()
+    row = bands.loc[month].dropna().astype(int)
+    print(f"{month:%B %Y}: {(row == 0).sum():,} of {len(row):,} counties in Structural Loss")
     fig = plt.figure(figsize=(1680 / d4.DPI, 1080 / d4.DPI), dpi=d4.DPI)
     k = 72 / d4.DPI
 
@@ -165,7 +168,7 @@ def history(p, bands):
     t(140, 340, "INTERACTIVE MAP", 30, BLUE, "semibold")
     for i, s in enumerate(("Labor force", "trends by", "county")):
         t(140, 402 + 76 * i, s, 64, d4.TEXT, "bold", "Schibsted Grotesk")
-    for i, s in enumerate(("Every U.S. county,", "July 2026")):
+    for i, s in enumerate(("Every U.S. county,", f"{month:%B %Y}")):
         t(140, 656 + 48 * i, s, 36, d4.TEXT_MUTED)
     t(140, 942, "Data 4 The People", 28, d4.TEXT, "semibold")
 
@@ -197,9 +200,9 @@ POSTS = {"betting-the-house-on-billionaires": billionaires, "labor-force-history
 
 
 def main():
-    cl, _, _ = july_data()
-    bands = band_table(cl)
-    for slug in sys.argv[1:] or POSTS:
+    slugs = sys.argv[1:] or list(POSTS)
+    bands = band_table(july_data()[0]) if "betting-the-house-on-billionaires" in slugs else None
+    for slug in slugs:
         POSTS[slug](Post(slug), bands)
         print("done", slug)
 

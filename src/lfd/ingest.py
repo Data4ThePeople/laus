@@ -31,6 +31,7 @@ FILES = {
 }
 LABOR_FORCE_MEASURE = "06"
 COUNTY_AREA_TYPE = "F"  # la.area_type: F = "Counties and equivalents"
+MIN_LATEST_SHARE = 0.9  # a newest month with fewer counties than this is not out yet
 
 
 def _load_env() -> None:
@@ -138,6 +139,22 @@ def load_observations(series: pd.DataFrame, raw_dir: Path = RAW) -> pd.DataFrame
     return obs[["series_id", "year", "month", "labor_force"]]
 
 
+def drop_partial_latest(panel: pd.DataFrame) -> pd.DataFrame:
+    """Drop the newest month while most counties have no value for it yet.
+
+    BLS posts a few large counties about a month before the full county file
+    (November 2026 opened with 3 of 3,221). Gaps earlier in the series, such as
+    October 2025, are kept.
+    """
+    while len(panel):
+        have = panel.groupby("date").labor_force.count()
+        if have.iloc[-1] >= MIN_LATEST_SHARE * have.max():
+            break
+        print(f"dropped {have.index[-1]:%Y-%m}: only {have.iloc[-1]:,} counties have a value so far")
+        panel = panel[panel.date < have.index[-1]]
+    return panel.reset_index(drop=True)
+
+
 def build_panel(raw_dir: Path = RAW) -> pd.DataFrame:
     series = load_series(raw_dir)
     areas = load_areas(raw_dir)
@@ -156,7 +173,7 @@ def build_panel(raw_dir: Path = RAW) -> pd.DataFrame:
     dup = panel.duplicated(["fips", "date"], keep=False)
     if dup.any():
         raise ValueError(f"duplicate (fips, date) rows:\n{panel[dup].head()}")
-    return panel
+    return drop_partial_latest(panel)
 
 
 def main(argv: list[str] | None = None) -> None:

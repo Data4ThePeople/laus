@@ -5,16 +5,17 @@ slug: labor-force-history-viz
 prismic_label: "Visualization: Labor Force History"
 prismic_id: abfuCxQAACYAxMRO
 date: 2026-09-15
-updated: 2026-11-04
+updated: 2026-12-28
+updated_time: 18:52:00-05:00
 section: Visualization
 hero: images/v2/labor-force-history-viz-hero-1680x1080.png
-hero_alt: Cover reading "Labor force trends by county. Every U.S. county, July 2026." Beside it, a map of U.S. counties, with Alaska, Hawaii and Puerto Rico below, shaded by 20-year change in labor force from dark orange for the largest losses to dark blue for the largest gains. Dark orange covers much of the Great Plains, the Midwest and Appalachia: 1,281 of 3,214 counties are down more than 10%.
+hero_alt: Cover reading "Labor force trends by county. Every U.S. county, October 2026." Beside it, a map of U.S. counties, with Alaska, Hawaii and Puerto Rico below, shaded by 20-year change in labor force from dark orange for the largest losses to dark blue for the largest gains. Dark orange covers much of the Great Plains, the Midwest and Appalachia: 1,129 of 3,214 counties are down more than 10%.
 meta_title: Labor Force by County: 20-Year Change Map, 2010 to Today
 description: See how every U.S. county's labor force changed over 20 years, month by month since 2010. Free interactive map built on BLS county data.
 keywords: labor force by county, county labor force data, labor force map by county, BLS LAUS county data, labor force decline by county, counties losing workers, county labor force trends, structural labor force decline
 schema_type: dataset
 license: https://www.data4thepeople.com/terms-of-use
-temporal: 1990-01/2026-07
+temporal: 1990-01/2026-10
 spatial: United States and Puerto Rico, all counties and county equivalents
 measured: Civilian labor force|persons; 20-year change in civilian labor force, same month|percent
 sources: https://www.bls.gov/lau/ | https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html
@@ -26,7 +27,6 @@ drop_cap: false
 heading_spacer: none
 caption_spacer: none
 dividers: false
-keep_schema: true
 ---
 
 # Visualizing Labor Force Trends by County
@@ -196,7 +196,7 @@ The six bands use a diverging scale: teal for growth, coral for loss, with the t
 
 A county gets no band in a month when either end of the 20-year comparison is missing. This happens more than you might expect, and the map shows it in gray rather than hiding it:
 
-- **October 2025.** BLS published no county data for that month except for Puerto Rico, because of the federal appropriations lapse. The map shows October 2025 as gray with a note, and the same hole will appear in October 2045 when that month becomes the base.
+- **October 2025.** BLS published no county data for that month except for Puerto Rico, because of the federal appropriations lapse. The map shows October 2025 as gray with a note, and the same hole will appear in October 2045 when that month becomes the base. October 2026 has its 20-year change, but it can't be compared with a year earlier outside Puerto Rico.
 - **Hurricane Katrina.** BLS published no data for seven New Orleans-area parishes from September 2005 through June 2006. Those parishes drop out of the map from September 2025 through June 2026 and return in July 2026.
 - **Puerto Rico in March and April 2020.** BLS published no Puerto Rico data for those two months. Puerto Rico drops out of those two frames and will drop out again in 2040.
 - **Alaska.** Seven census areas were created in 2010 or 2020 and do not yet have 20 years of history. They stay gray throughout.
@@ -213,7 +213,7 @@ A county gets no band in a month when either end of the 20-year comparison is mi
 
 ## Part 2, The play animation (new)
 
-Press Play and the map steps through every month from January 2010 to the latest month, 199 frames in all. At 1x the map advances three months a second, so the full run takes about 65 seconds. The 2x and 5x buttons run six and fifteen months a second. Frames cut hard from one month to the next with no fading, so what you see at any instant is one real month.
+Press Play and the map steps through every month from January 2010 to the latest month, 202 frames in all. At 1x the map advances three months a second, so the full run takes about 67 seconds. The 2x and 5x buttons run six and fifteen months a second. Frames cut hard from one month to the next with no fading, so what you see at any instant is one real month.
 
 Playback stops on the latest month. Every panel on the page, including the hover chart for a pinned county, updates with each frame.
 
@@ -271,7 +271,7 @@ A county can be in Structural Loss and on positive watch at the same time. That 
 
 **Counties by band.** The count in each band for the month on the map, with a bar for its share. When watch flags are on, the panel adds the count of positive and negative flags.
 
-**Change from a year earlier.** Every count compares the month on the map to the same calendar month one year earlier, among counties with data in both months. The rows are: Structural Loss a year earlier and now; counties that entered and left Structural Loss; counties that moved down or up a band; counties whose 20-year change worsened or improved; Structural Loss counties on positive watch; and counties outside Structural Loss on negative watch.
+**Change from a year earlier.** Every count compares the month on the map to the same calendar month one year earlier, among counties with data in both months. The rows are: Structural Loss a year earlier and now; counties that entered and left Structural Loss; counties that moved down or up a band; counties whose 20-year change worsened or improved; Structural Loss counties on positive watch; and counties outside Structural Loss on negative watch. When BLS skipped most counties in one of the two months, as in October 2025, the panel says so and shows no comparison.
 
 **Top counties this month.** The largest counties, five on a full screen and three in the embedded view, by labor force, that entered Structural Loss since a year earlier; the largest in Structural Loss on positive watch; and the largest outside Structural Loss on negative watch.
 
