@@ -1,0 +1,11 @@
+{
+  "title": "South Carolina: 39 of 46 counties are turning back up",
+  "caption": "Counties on positive watch, July 2026. No South Carolina county is on negative watch.",
+  "source": "U.S. Bureau of Labor Statistics (LAUS); Data 4 The People analysis",
+  "source_ids": [],
+  "alt": "Map of South Carolina’s 46 counties for July 2026. Thirty-nine are shaded blue for positive watch and seven are gray, including Orangeburg, Georgetown and Cherokee, which are labeled. No county in the state is on negative watch.",
+  "width": "wide",
+  "data_through": "2026-07-01",
+  "cadence": null,
+  "method_link": "https://github.com/Data4ThePeople/laus/blob/main/DATASETS.md"
+}

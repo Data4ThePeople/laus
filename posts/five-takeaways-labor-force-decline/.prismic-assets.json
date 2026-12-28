@@ -117,5 +117,124 @@
     "height": 1000,
     "url": "https://images.prismic.io/data4thepeople/y5oZ6LYeaTBn_H8Z_05-8-midland-tx.png?auto=format,compress",
     "stamp": "83169:1789590236"
+  },
+  "images/v2/01-structural-loss-over-time.png": {
+    "id": "KDJSFaGF1kfMPeTe",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/KDJSFaGF1kfMPeTe_01-structural-loss-over-time.png?auto=format,compress",
+    "stamp": "132455:1798484933"
+  },
+  "images/v2/02-january-to-july.png": {
+    "id": "2hdrglQSN1psyEmj",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/2hdrglQSN1psyEmj_02-january-to-july.png?auto=format,compress",
+    "stamp": "76559:1798484933"
+  },
+  "images/v2/03a-negative-watch-states.png": {
+    "id": "ipMwj_seAlGgWEIz",
+    "width": 1600,
+    "height": 1100,
+    "url": "https://images.prismic.io/data4thepeople/ipMwj_seAlGgWEIz_03a-negative-watch-states.png?auto=format,compress",
+    "stamp": "106784:1798484933"
+  },
+  "images/v2/03b-mi-negative-watch.png": {
+    "id": "vuGbjE_MoROfQI6R",
+    "width": 1600,
+    "height": 1280,
+    "url": "https://images.prismic.io/data4thepeople/vuGbjE_MoROfQI6R_03b-mi-negative-watch.png?auto=format,compress",
+    "stamp": "156175:1798484933"
+  },
+  "images/v2/03c-co-largest-counties.png": {
+    "id": "D0m1zAkKkClufEoI",
+    "width": 1600,
+    "height": 1200,
+    "url": "https://images.prismic.io/data4thepeople/D0m1zAkKkClufEoI_03c-co-largest-counties.png?auto=format,compress",
+    "stamp": "143991:1798484933"
+  },
+  "images/v2/04a-positive-watch-states.png": {
+    "id": "KIAnGXvo2EH4a-qL",
+    "width": 1600,
+    "height": 1100,
+    "url": "https://images.prismic.io/data4thepeople/KIAnGXvo2EH4a-qL_04a-positive-watch-states.png?auto=format,compress",
+    "stamp": "113763:1798484933"
+  },
+  "images/v2/04b-sc-positive-watch.png": {
+    "id": "dTHNYi4EExweETF_",
+    "width": 1600,
+    "height": 1280,
+    "url": "https://images.prismic.io/data4thepeople/dTHNYi4EExweETF__04b-sc-positive-watch.png?auto=format,compress",
+    "stamp": "187666:1798484933"
+  },
+  "images/v2/05a-hypergrowth-falling.png": {
+    "id": "7ByXRBi8EFnW26ZV",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/7ByXRBi8EFnW26ZV_05a-hypergrowth-falling.png?auto=format,compress",
+    "stamp": "126005:1798484933"
+  },
+  "images/v2/05-1-wake-nc-carousel.png": {
+    "id": "oBdDtCiCb4nG0JpP",
+    "width": 1600,
+    "height": 1060,
+    "url": "https://images.prismic.io/data4thepeople/oBdDtCiCb4nG0JpP_05-1-wake-nc-carousel.png?auto=format,compress",
+    "stamp": "94598:1798484934"
+  },
+  "images/v2/05-2-mecklenburg-nc-carousel.png": {
+    "id": "LIwrvO5gV8Jrs-JI",
+    "width": 1600,
+    "height": 1060,
+    "url": "https://images.prismic.io/data4thepeople/LIwrvO5gV8Jrs-JI_05-2-mecklenburg-nc-carousel.png?auto=format,compress",
+    "stamp": "99659:1798484934"
+  },
+  "images/v2/05-3-denver-co-carousel.png": {
+    "id": "j9dj37LMqfv01Q1v",
+    "width": 1600,
+    "height": 1060,
+    "url": "https://images.prismic.io/data4thepeople/j9dj37LMqfv01Q1v_05-3-denver-co-carousel.png?auto=format,compress",
+    "stamp": "101471:1798484934"
+  },
+  "images/v2/05-4-loudoun-va-carousel.png": {
+    "id": "imG4KUJB9_PcnOcu",
+    "width": 1600,
+    "height": 1060,
+    "url": "https://images.prismic.io/data4thepeople/imG4KUJB9_PcnOcu_05-4-loudoun-va-carousel.png?auto=format,compress",
+    "stamp": "90488:1798484934"
+  },
+  "images/v2/05-5-pinal-az-carousel.png": {
+    "id": "tLb6KPJe5klX6p77",
+    "width": 1600,
+    "height": 1060,
+    "url": "https://images.prismic.io/data4thepeople/tLb6KPJe5klX6p77_05-5-pinal-az-carousel.png?auto=format,compress",
+    "stamp": "78842:1798484934"
+  },
+  "images/v2/05-6-benton-ar-carousel.png": {
+    "id": "Fb0feOzea3GZfbfx",
+    "width": 1600,
+    "height": 1060,
+    "url": "https://images.prismic.io/data4thepeople/Fb0feOzea3GZfbfx_05-6-benton-ar-carousel.png?auto=format,compress",
+    "stamp": "78266:1798484934"
+  },
+  "images/v2/05-7-charleston-sc-carousel.png": {
+    "id": "yYMMUyLJ4iLeQQzH",
+    "width": 1600,
+    "height": 1060,
+    "url": "https://images.prismic.io/data4thepeople/yYMMUyLJ4iLeQQzH_05-7-charleston-sc-carousel.png?auto=format,compress",
+    "stamp": "80965:1798484934"
+  },
+  "images/v2/05-8-midland-tx-carousel.png": {
+    "id": "BdBD7VugzcQwc6h7",
+    "width": 1600,
+    "height": 1060,
+    "url": "https://images.prismic.io/data4thepeople/BdBD7VugzcQwc6h7_05-8-midland-tx-carousel.png?auto=format,compress",
+    "stamp": "69216:1798484934"
+  },
+  "images/v2/five-takeaways-labor-force-decline-hero-1680x1080.png": {
+    "id": "SlnfcjYF3Q1Qg33A",
+    "width": 1680,
+    "height": 1080,
+    "url": "https://images.prismic.io/data4thepeople/SlnfcjYF3Q1Qg33A_five-takeaways-labor-force-decline-hero-1680x1080.png?auto=format,compress",
+    "stamp": "100401:1798484934"
   }
 }

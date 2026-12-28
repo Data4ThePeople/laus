@@ -1,0 +1,11 @@
+{
+  "title": "Midland County, Texas",
+  "caption": "Labor force, monthly. Up 47% over 20 years, and up 2.2% in the past year.",
+  "source": "U.S. Bureau of Labor Statistics (LAUS); Data 4 The People analysis",
+  "source_ids": [],
+  "alt": "Line chart of Midland County, Texas’s monthly labor force from 2016 to July 2026, in blue. It starts near 74,000 and ends at its highest point, at about 105,000. It is up 2.2% over the past year.",
+  "width": "column",
+  "data_through": "2026-07-01",
+  "cadence": "monthly",
+  "method_link": "https://github.com/Data4ThePeople/laus/blob/main/DATASETS.md"
+}

@@ -1,0 +1,11 @@
+{
+  "title": "Benton County, Arkansas",
+  "caption": "Labor force, monthly. Up 71% over 20 years, and up 3.4% in the past year.",
+  "source": "U.S. Bureau of Labor Statistics (LAUS); Data 4 The People analysis",
+  "source_ids": [],
+  "alt": "Line chart of Benton County, Arkansas’s monthly labor force from 2016 to July 2026, in blue. It starts near 125,000 and ends at its highest point, at about 177,000. It is up 3.4% over the past year.",
+  "width": "column",
+  "data_through": "2026-07-01",
+  "cadence": "monthly",
+  "method_link": "https://github.com/Data4ThePeople/laus/blob/main/DATASETS.md"
+}

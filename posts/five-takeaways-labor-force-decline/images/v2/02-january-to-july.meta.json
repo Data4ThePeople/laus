@@ -1,0 +1,11 @@
+{
+  "title": "The weakest first seven months outside the pandemic",
+  "caption": "Percent of U.S. counties whose labor force fell from January to July of each year, 1990 to 2026.",
+  "source": "U.S. Bureau of Labor Statistics (LAUS); Data 4 The People analysis",
+  "source_ids": [],
+  "alt": "Stacked bar chart, one bar per year from 1990 to 2026, showing the share of U.S. counties whose labor force fell between January and July of the same year. The orange share, counties that lost labor force, is 38% in 2026 and 35% in 2025, against a 1990 to 2019 median of 21%. Only 2020, at 61%, was worse.",
+  "width": "column",
+  "data_through": "2026-07-01",
+  "cadence": "yearly",
+  "method_link": "https://github.com/Data4ThePeople/laus/blob/main/DATASETS.md"
+}

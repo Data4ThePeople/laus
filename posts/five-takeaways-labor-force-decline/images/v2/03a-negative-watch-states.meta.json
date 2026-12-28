@@ -1,0 +1,11 @@
+{
+  "title": "Five states with the largest share on negative watch",
+  "caption": "Percent of each state’s counties on negative watch, July 2026: labor force down from a year ago and from three years ago.",
+  "source": "U.S. Bureau of Labor Statistics (LAUS); Data 4 The People analysis",
+  "source_ids": [],
+  "alt": "Horizontal bar chart of the five states with the largest share of counties on negative watch in July 2026. Vermont leads at 93%, or 13 of 14 counties, then Michigan at 87% with 72 of 83, Wyoming at 83% with 19 of 23, Colorado at 56% with 36 of 64, and Illinois at 49% with 50 of 102. Only Illinois has any counties on positive watch, with four.",
+  "width": "column",
+  "data_through": "2026-07-01",
+  "cadence": null,
+  "method_link": "https://github.com/Data4ThePeople/laus/blob/main/DATASETS.md"
+}

@@ -1,0 +1,11 @@
+{
+  "title": "Denver County, Colorado",
+  "caption": "Labor force, monthly. Up 45% over 20 years, and down 1.8% in the past year.",
+  "source": "U.S. Bureau of Labor Statistics (LAUS); Data 4 The People analysis",
+  "source_ids": [],
+  "alt": "Line chart of Denver County, Colorado’s monthly labor force from 2016 to July 2026, in orange. It starts near 391,000 and peaks in September 2024, near 456,000. It is at about 448,000 in July 2026, down 1.8% over the past year.",
+  "width": "column",
+  "data_through": "2026-07-01",
+  "cadence": "monthly",
+  "method_link": "https://github.com/Data4ThePeople/laus/blob/main/DATASETS.md"
+}

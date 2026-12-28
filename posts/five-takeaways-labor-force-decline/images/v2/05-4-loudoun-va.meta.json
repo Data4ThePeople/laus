@@ -1,0 +1,11 @@
+{
+  "title": "Loudoun County, Virginia",
+  "caption": "Labor force, monthly. Up 55% over 20 years, and down 2.2% in the past year.",
+  "source": "U.S. Bureau of Labor Statistics (LAUS); Data 4 The People analysis",
+  "source_ids": [],
+  "alt": "Line chart of Loudoun County, Virginia’s monthly labor force from 2016 to July 2026, in orange. It starts near 208,000 and peaks in July 2024, near 256,000. It is at about 249,000 in July 2026, down 2.2% over the past year.",
+  "width": "column",
+  "data_through": "2026-07-01",
+  "cadence": "monthly",
+  "method_link": "https://github.com/Data4ThePeople/laus/blob/main/DATASETS.md"
+}

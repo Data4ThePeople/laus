@@ -1,0 +1,11 @@
+{
+  "title": "Michigan’s two measures of work split apart in 2026",
+  "caption": "Percent change since January 2025, seasonally adjusted. Employed residents counts people living in Michigan who have a job. Payroll jobs counts nonfarm jobs at Michigan employers.",
+  "source": "U.S. Bureau of Labor Statistics (LAUS, CES); Data 4 The People analysis",
+  "source_ids": [],
+  "alt": "Line chart from January 2024 to September 2026 showing the change since January 2025 in two Michigan series, seasonally adjusted. Payroll jobs, in orange, stay within a fraction of a percent of zero and end at plus 0.2%. Employed residents, in blue, decline slowly through 2025, then fall faster in 2026 and end at minus 4.5%. The employed residents line has a gap at October 2025, when no estimate was published.",
+  "width": "column",
+  "data_through": "2026-09-01",
+  "cadence": "monthly",
+  "method_link": "https://github.com/Data4ThePeople/laus/blob/main/DATASETS.md"
+}

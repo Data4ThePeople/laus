@@ -1,0 +1,11 @@
+{
+  "title": "Pinal County, Arizona",
+  "caption": "Labor force, monthly. Up 121% over 20 years, and down 2.2% in the past year.",
+  "source": "U.S. Bureau of Labor Statistics (LAUS); Data 4 The People analysis",
+  "source_ids": [],
+  "alt": "Line chart of Pinal County, Arizona’s monthly labor force from 2016 to July 2026, in orange. It starts near 156,000 and peaks in September 2025, near 232,000. It is at about 224,000 in July 2026, down 2.2% over the past year.",
+  "width": "column",
+  "data_through": "2026-07-01",
+  "cadence": "monthly",
+  "method_link": "https://github.com/Data4ThePeople/laus/blob/main/DATASETS.md"
+}

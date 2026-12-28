@@ -1,0 +1,11 @@
+{
+  "title": "Five states with the largest share on positive watch",
+  "caption": "Percent of each state’s counties on positive watch, July 2026: labor force climbing off a low and above where it was three years ago.",
+  "source": "U.S. Bureau of Labor Statistics (LAUS); Data 4 The People analysis",
+  "source_ids": [],
+  "alt": "Horizontal bar chart of the five states with the largest share of counties on positive watch in July 2026. South Carolina leads at 85%, or 39 of 46 counties, then Nevada at 76% with 13 of 17, North Dakota at 68% with 36 of 53, Arkansas at 52% with 39 of 75, and Alaska at 48% with 11 of 23. No South Carolina county is on negative watch.",
+  "width": "column",
+  "data_through": "2026-07-01",
+  "cadence": null,
+  "method_link": "https://github.com/Data4ThePeople/laus/blob/main/DATASETS.md"
+}

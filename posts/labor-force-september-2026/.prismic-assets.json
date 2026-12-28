@@ -33,5 +33,40 @@
     "height": 1000,
     "url": "https://images.prismic.io/data4thepeople/uwEIO9ZCjwr7l9KU_sep26-03-mi-labor-force-jobs.png?auto=format,compress",
     "stamp": "122538:1793789995"
+  },
+  "images/v2/sep26-01-septembers.png": {
+    "id": "r8zg1JcrzPzAqXBu",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/r8zg1JcrzPzAqXBu_sep26-01-septembers.png?auto=format,compress",
+    "stamp": "75675:1798484931"
+  },
+  "images/v2/sep26-09-septembers-bands.png": {
+    "id": "ku9T_OqmL0757Ham",
+    "width": 1600,
+    "height": 1240,
+    "url": "https://images.prismic.io/data4thepeople/ku9T_OqmL0757Ham_sep26-09-septembers-bands.png?auto=format,compress",
+    "stamp": "160058:1798484931"
+  },
+  "images/v2/sep26-03-mi-labor-force-jobs.png": {
+    "id": "nftkRhTFge2vyqT9",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/nftkRhTFge2vyqT9_sep26-03-mi-labor-force-jobs.png?auto=format,compress",
+    "stamp": "102422:1798484931"
+  },
+  "images/v2/sep26-11-state-gaps.png": {
+    "id": "iGaMYK6SOkILK2yV",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/iGaMYK6SOkILK2yV_sep26-11-state-gaps.png?auto=format,compress",
+    "stamp": "96160:1798484931"
+  },
+  "images/v2/labor-force-september-2026-hero-1680x1080.png": {
+    "id": "zuM8ZYxpB3xX4tVk",
+    "width": 1680,
+    "height": 1080,
+    "url": "https://images.prismic.io/data4thepeople/zuM8ZYxpB3xX4tVk_labor-force-september-2026-hero-1680x1080.png?auto=format,compress",
+    "stamp": "77043:1798484931"
   }
 }

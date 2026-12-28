@@ -1,0 +1,11 @@
+{
+  "title": "States where residents’ jobs and employers’ jobs disagree",
+  "caption": "Number of states, of 50 plus DC, where the one-year change in employed residents differs from the one-year change in jobs by 2 points or more. Not seasonally adjusted. Jobs from tax records through March 2026, then the payroll survey. No estimate for October 2025.",
+  "source": "U.S. Bureau of Labor Statistics (LAUS, QCEW, CES); Data 4 The People analysis",
+  "source_ids": [],
+  "alt": "Monthly bar chart, January 2015 to September 2026: the number of states, of 50 plus DC, where the one-year change in employed residents differs from jobs by 2 points or more. Blue bars above the line: residents ran ahead. Orange bars below: they trailed. A dashed line marks March 2020. Before it, counts stay under 5. Up to 28 states ran ahead in 2020 and early 2021. Trailing counts reach 18 in August 2021, are 0 to 3 in 2025, then 18 in June 2026 and 14 in September.",
+  "width": "wide",
+  "data_through": "2026-09-01",
+  "cadence": "monthly",
+  "method_link": "https://github.com/Data4ThePeople/laus/blob/main/DATASETS.md"
+}

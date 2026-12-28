@@ -1,0 +1,11 @@
+{
+  "title": "Colorado’s largest counties are all shrinking",
+  "caption": "Percent change in labor force, July 2025 to July 2026, and labor force in July 2026. Only Boulder is on negative watch.",
+  "source": "U.S. Bureau of Labor Statistics (LAUS); Data 4 The People analysis",
+  "source_ids": [],
+  "alt": "Horizontal bar chart of the year-over-year change in labor force for Colorado’s ten largest counties, July 2025 to July 2026. Every bar is negative, from Larimer at 0.8% down to Mesa at 2.7%. Denver, the largest at 448,000 workers, is down 1.8%. Only Boulder is on negative watch.",
+  "width": "column",
+  "data_through": "2026-07-01",
+  "cadence": null,
+  "method_link": "https://github.com/Data4ThePeople/laus/blob/main/DATASETS.md"
+}

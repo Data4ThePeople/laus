@@ -1,0 +1,11 @@
+{
+  "title": "Even the fastest-growing counties have stopped growing",
+  "caption": "Percent of hyper-growth counties whose labor force is below the same month a year earlier, monthly.",
+  "source": "U.S. Bureau of Labor Statistics (LAUS); Data 4 The People analysis",
+  "source_ids": [],
+  "alt": "Line chart of the share of hyper-growth counties whose labor force is below the same month a year earlier, monthly from 2010 to 2026. The share stays under 9% from 2022 through 2024, then climbs to 48% by July 2026. The pandemic peak was 77% in April 2020.",
+  "width": "column",
+  "data_through": "2026-07-01",
+  "cadence": "monthly",
+  "method_link": "https://github.com/Data4ThePeople/laus/blob/main/DATASETS.md"
+}
