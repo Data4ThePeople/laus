@@ -24,8 +24,8 @@ app_url: https://data4thepeople.github.io/laus/
 app_name: Twenty-year change in labor force by county
 app_category: ReferenceApplication
 drop_cap: false
-heading_spacer: none
-caption_spacer: none
+heading_spacer: 20px
+caption_spacer: 20px
 dividers: false
 ---
 
@@ -42,6 +42,8 @@ The map below shows every U.S. county's 20-year change in civilian labor force, 
 ::: spacer 40px
 
 ## Purpose
+
+::: spacer 5px
 
 This visualization answers one question at a glance: is this county's labor force growing or shrinking over the long run, and is that changing now?
 
@@ -62,6 +64,8 @@ The visualization is free, and we rebuild it after BLS publishes each new month 
 
 ## How to use
 
+::: spacer 5px
+
 **Observe.** The map is a heat map of every U.S. county and Puerto Rico municipio, colored by the change in its civilian labor force over the 20 years ending in the month shown. Six colors run from deepest teal for the fastest-growing counties to darkest coral for the counties in structural loss. The month is in large type above the map.
 
 **Play.** Press Play to watch the map move one month at a time from January 2010 to the latest month. The 1x, 2x and 5x buttons set the speed. The slider and the arrow buttons step to any month by hand, and the left and right arrow keys do the same.
@@ -76,11 +80,15 @@ The visualization is free, and we rebuild it after BLS publishes each new month 
 
 ## What this page is
 
+::: spacer 5px
+
 Every chart we publish should be verifiable, questionable and reproducible by anyone. This page documents the complete method: where the data comes from, every transformation, and every decision point. Nothing here is proprietary. The code and the data pipeline are public in [our GitHub repository](https://github.com/Data4ThePeople/laus), and a reader with a computer and an internet connection can rebuild the whole page from scratch.
 
 ::: spacer 20px
 
 ## The data source
+
+::: spacer 5px
 
 Every labor force figure comes from the U.S. Bureau of Labor Statistics program called Local Area Unemployment Statistics, or LAUS. LAUS publishes monthly estimates of the labor force, employment and unemployment for every county and county equivalent in the United States and Puerto Rico. The data is public and free.
 
@@ -118,6 +126,8 @@ We use one measure, the civilian labor force, at one geography, counties and equ
     </tbody>
   </table>
 :::
+
+::: spacer 20px
 
 The county shapes on the map come from the U.S. Census Bureau's 2024 cartographic boundary files at the 1:5,000,000 scale, which include Puerto Rico. Counties are joined to their data on the five-digit county FIPS code.
 
@@ -182,6 +192,8 @@ The six bands and their ranges are below.
   </table>
 :::
 
+::: spacer 20px
+
 Each edge belongs to the band above it. A county at exactly -10.0% is At-risk, not Structural Loss. A county at exactly +20.0% is a Superstar. The band edges live in one place in the code and every table, count and color on the page derives from them.
 
 ::: spacer 20px
@@ -213,6 +225,8 @@ A county gets no band in a month when either end of the 20-year comparison is mi
 
 ## Part 2, The play animation (new)
 
+::: spacer 5px
+
 Press Play and the map steps through every month from January 2010 to the latest month, 202 frames in all. At 1x the map advances three months a second, so the full run takes about 67 seconds. The 2x and 5x buttons run six and fifteen months a second. Frames cut hard from one month to the next with no fading, so what you see at any instant is one real month.
 
 Playback stops on the latest month. Every panel on the page, including the hover chart for a pinned county, updates with each frame.
@@ -220,6 +234,8 @@ Playback stops on the latest month. Every panel on the page, including the hover
 ::: spacer 20px
 
 ## Part 3, The hover trend chart
+
+::: spacer 5px
 
 Hover or tap a county and the chart shows its monthly labor force over the exact 20 years behind its color: 240 months, ending in the month on the map. A dot marks each end of the window. The label above the chart reads the county's labor force, its 20-year change, its band and any watch flag.
 
@@ -242,6 +258,8 @@ Labor force values in the label and in the lists are exact for counties whose la
 ::: spacer 20px
 
 ## Part 4, Watch flags (new)
+
+::: spacer 5px
 
 The color tells you where a county stands against 20 years ago. The stripes tell you which way it is heading right now.
 
@@ -269,6 +287,8 @@ A county can be in Structural Loss and on positive watch at the same time. That 
 
 ## Part 5, The stats panels
 
+::: spacer 5px
+
 **Counties by band.** The count in each band for the month on the map, with a bar for its share. When watch flags are on, the panel adds the count of positive and negative flags.
 
 **Change from a year earlier.** Every count compares the month on the map to the same calendar month one year earlier, among counties with data in both months. The rows are: Structural Loss a year earlier and now; counties that entered and left Structural Loss; counties that moved down or up a band; counties whose 20-year change worsened or improved; Structural Loss counties on positive watch; and counties outside Structural Loss on negative watch. When BLS skipped most counties in one of the two months, as in October 2025, the panel says so and shows no comparison.
@@ -280,6 +300,8 @@ All three panels follow the state selector.
 ::: spacer 20px
 
 ## Updating
+
+::: spacer 5px
 
 We rebuild the page after BLS publishes a new month of county data, which arrives roughly a month to six weeks after the month ends. The process is mechanical. A script downloads the BLS files, computes every 20-year change and band, computes the watch flags, and writes the page. The page is one file with no server behind it, published from the public repository. No number on it is typed by hand.
 
@@ -301,6 +323,8 @@ BLS revises county data each spring. When that happens the whole history is rebu
 ::: spacer 20px
 
 ## Reproduce it yourself
+
+::: spacer 5px
 
 Everything needed is public. [Our GitHub repository](https://github.com/Data4ThePeople/laus) holds the code, the tests, and this method. Run the five commands in its README in order: ingest, classify, watch, geo, viz. The first downloads about 340 megabytes from BLS; the last writes the page. The band edges, the watch thresholds and the color scale each live in one named place in the code.
 

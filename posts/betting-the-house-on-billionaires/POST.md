@@ -14,8 +14,8 @@ description: Nebraska has 59 of 93 counties in structural labor force loss, Arka
 keywords: nebraska labor force, arkansas labor force, labor force decline by county, bentonville economy, omaha economy, counties losing workers, structural labor force decline, wealth concentration
 schema_type: article
 drop_cap: false
-heading_spacer: none
-caption_spacer: none
+heading_spacer: 20px
+caption_spacer: 20px
 dividers: false
 updated: 2026-12-28
 updated_time: 18:26:00-05:00
@@ -47,6 +47,8 @@ Or the billionaires running the biggest AI labs, who have just [warned us about 
 ::: spacer 20px
 
 ## Can billionaires prop up their own communities?
+
+::: spacer 5px
 
 But this post is not about these billionaires. It's a post on the local labor force dynamics that we have been exploring for months.
 
@@ -82,6 +84,8 @@ Omaha's growth is impossible to directly attribute to Warren Buffett and Berkshi
 
 ## America's billionaire concentration risk
 
+::: spacer 5px
+
 This is the model that America has chosen to test out. Let just under 1,000 people accumulate [$8.4 trillion](https://www.forbes.com/sites/chasewithorn/2026/03/10/2026-worlds-billionaires-list-facts-and-figures/) and watch them drive GDP growth for America. The rest of us may not benefit much, but when the powers that be are just looking at the aggregate numbers, growth is growth – does it matter how we get it?
 
 I think it does. First off, my bias is clear here. I would prefer to live in a country where all people had great opportunity to improve their standard of living. But that's my bias, and it's OK if you don't agree. So instead, I will make a different argument for why betting the house on billionaires is a mistake. There is too much concentration risk.
@@ -97,6 +101,8 @@ Maybe that's why it feels like America has grown so weak.
 ::: divider
 
 ## How we measured this
+
+::: spacer 5px
 
 Both maps come from the same county data as [our labor force map](https://www.data4thepeople.com/p/labor-force-history-viz): the civilian labor force by county from the Bureau of Labor Statistics Local Area Unemployment Statistics program, not seasonally adjusted. Each county is compared to the same calendar month 20 years earlier, so a July frame is always measured against July. A county is in structural loss, our orange, when its labor force is more than 10% below that mark, and in hyper-growth, our darkest blue, when it is more than 40% above it. The frames run from January 2010 to July 2026. Months from 2026 are preliminary until the spring revision. The map is free to use, and the code behind it is public in [our GitHub repository](https://github.com/Data4ThePeople/laus).
 

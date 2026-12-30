@@ -26,6 +26,8 @@ We rebuilt [our county labor force map](https://www.data4thepeople.com/p/labor-f
 
 ## 1. Two in five counties have lost more than 10% of their labor force
 
+::: spacer 5px
+
 A county is in structural loss when its civilian labor force, as measured by the Bureau of Labor Statistics, is more than 10% below where it stood 20 years earlier. In 2010 that was 7% of counties. It is now 40%, the highest on record. At the end of 2025, the data behind our first map, it was 33%. In [June we reported](https://www.data4thepeople.com/p/geographic-virus-accelerating/) that the count had grown by 132 counties in a year.
 
 #### Counties in structural labor force loss, 2010 to 2026
@@ -35,6 +37,8 @@ A county is in structural loss when its civilian labor force, as measured by the
 
 ## 2. The first seven months were the weakest since 2020
 
+::: spacer 5px
+
 Counties normally add workers over the first seven months of the year. This year 38% of them lost workers instead, against a long-run figure of 21%. Second worst was last year.
 
 #### The weakest first seven months outside the pandemic
@@ -43,6 +47,8 @@ Counties normally add workers over the first seven months of the year. This year
 *Percent of U.S. counties whose labor force fell from January to July of each year, 1990 to 2026. January and July fall in the same year, so this comparison is not affected by the January change in population estimates. Source: BLS LAUS.*
 
 ## 3. Some states are sliding almost everywhere
+
+::: spacer 5px
 
 Our map puts a county on negative watch when its labor force is below both a year ago and three years ago. In four states, most counties carry that flag. Illinois is just under half, at 49%.
 
@@ -67,6 +73,8 @@ Colorado is fourth on the list, and it is the opposite story from Michigan. In M
 
 ## 4. It's not all doom and gloom...
 
+::: spacer 5px
+
 Some states have labor forces with positive momentum. The following chart shows the top five states by percent of counties on positive watch.
 
 #### Five states with the largest share on positive watch
@@ -82,6 +90,8 @@ Look at the South Carolina map. We looked for a reason and found migration, not 
 *Counties on positive watch, July 2026. No South Carolina county is on negative watch. The counties shaded blue hold 95% of South Carolina's workers. Source: BLS LAUS.*
 
 ## 5. Even the boom counties have stopped
+
+::: spacer 5px
 
 Hyper-growth counties are those whose labor force is more than 40% above its level 20 years ago. Our original key takeaway back in March was that U.S. counties had bifurcated into the haves and have-nots when it came to their labor forces. In 2026 the have counties are stalling, and some are shrinking. Two years ago, 3% of them were shrinking. Today 48% are.
 
@@ -113,6 +123,8 @@ Some of the best known growth counties in the country peaked in the past two yea
 
 ## Look up your own county
 
+::: spacer 5px
+
 The map is free. Press play to watch the last 16 years, pick your state, and hover any county to see its trend.
 
 <iframe src="https://data4thepeople.github.io/laus/" width="100%" height="780" style="border:0" title="Twenty-year change in labor force by county"></iframe>
@@ -120,6 +132,8 @@ The map is free. Press play to watch the last 16 years, pick your state, and hov
 ::: spacer 40px
 
 ## What are you finding?
+
+::: spacer 5px
 
 Let us know! Or better yet, bring the discussion to social media and share your thoughts. Tagging our work and sharing the data is much appreciated.
 
@@ -135,6 +149,8 @@ The full method is on [the visualization page](https://www.data4thepeople.com/p/
 :::
 
 ## Common questions
+
+::: spacer 5px
 
 ### What is the labor force?
 
