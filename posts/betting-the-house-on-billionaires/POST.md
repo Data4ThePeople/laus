@@ -24,7 +24,7 @@ updated_time: 18:26:00-05:00
 # Is America betting the house on its billionaires?
 
 ::: blurb
-<strong><em>Disclaimer: While this post is rooted in data, much of it reflects my opinion based on my experience of America. Take what you want from it and leave the rest.</em></strong>
+**A note before you read:** This post is based on public data, but it has more of my own opinion in it than usual. That opinion comes from my experience of America. Take what you want from it and leave the rest.
 :::
 
 ::: spacer 20px
